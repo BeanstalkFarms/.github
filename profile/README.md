@@ -27,7 +27,6 @@ Beanstalk forms the monetary basis of an Ethereum-native, rent-free economy faci
 ### Beanstalk 
 * [Beanstalk Whitepaper](https://bean.money/beanstalk.pdf)
 * [Beanstalk UI](https://app.bean.money)
-* [Beanstalk Discord](https://discord.gg/beanstalk)
 * [Beanstalk Twitter](https://twitter.com/BeanstalkFarms)
 * [Farmers' Almanac](https://docs.bean.money/almanac)
 * [Agronomics Handbook](https://docs.bean.money/developers)
