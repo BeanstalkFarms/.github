@@ -2,11 +2,6 @@
 
 # Beanstalk
 
-[![Discord][discord-badge]][discord-url]
-
-[discord-badge]: https://img.shields.io/discord/880413392916054098?label=Beanstalk
-[discord-url]: https://discord.gg/beanstalk
-
 Beanstalk is a permissionless fiat stablecoin protocol.
 
 Beanstalk forms the monetary basis of an Ethereum-native, rent-free economy facilitated by the seigniorage of its native fiat currency, a stablecoin called Bean.
