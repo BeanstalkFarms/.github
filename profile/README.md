@@ -21,7 +21,7 @@ Beanstalk forms the monetary basis of an Ethereum-native, rent-free economy faci
 ## Links
 
 * [Beanstalk Farms Twitter](https://twitter.com/BeanstalkFarms)
-* [Immunefi Bug Bounty Program](https://immunefi.com/bounty/beanstalk)
+* [Sherlock Bug Bounty Program](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69)
 * [Audits](https://github.com/BeanstalkFarms/Beanstalk-Audits)
 
 ### Beanstalk 
